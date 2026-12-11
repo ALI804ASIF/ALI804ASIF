@@ -35,6 +35,7 @@ I seek to investigate how theoretical frameworks can be translated into computat
 
 ## Computational Projects & Repositories
 
-My GitHub repositories document computational projects, analytical work, research implementations, and technical experiments.
+My computational projects, analytical work, research implementations, and technical experiments are documented in my repositories.
 
-[Visit my GitHub profile](https://github.com/ALI804ASIF)
+[Explore my project repositories](https://github.com/ALI804ASIF?tab=repositories)
+
