@@ -39,3 +39,8 @@ My computational projects, analytical work, research implementations, and techni
 
 [Explore my project repositories](https://github.com/ALI804ASIF?tab=repositories)
 
+## Professional Profile
+
+You can also visit my LinkedIn profile.
+
+[Visit my LinkedIn Profile](https://www.linkedin.com/in/aliasifcnk8491/)
